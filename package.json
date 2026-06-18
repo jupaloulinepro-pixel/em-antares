@@ -1,0 +1,23 @@
+{
+  "name": "em-antares",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "remotion studio",
+    "build": "remotion render",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "http://local_proxy@127.0.0.1:35565/git/jupaloulinepro-pixel/em-antares"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@remotion/cli": "^4.0.481",
+    "@remotion/player": "^4.0.481",
+    "remotion": "^4.0.481"
+  }
+}
